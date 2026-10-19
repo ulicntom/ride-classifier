@@ -6,9 +6,10 @@
         "gravel_bike": {
           "name": "Lux SLX"
         },
+	"commute":{
           "name": "Commute"
-        }
-      }
-    }
-
+        
+     }
+   }
+ }
 

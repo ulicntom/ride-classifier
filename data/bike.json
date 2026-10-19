@@ -1,0 +1,14 @@
+    {
+      "bikes": {
+        "road_bike": {
+          "name": "Canyon"
+        },
+        "gravel_bike": {
+          "name": "Lux SLX"
+        },
+          "name": "Commute"
+        }
+      }
+    }
+
+

@@ -5,6 +5,10 @@ data/processed/*
 !data/processed/.gitkeep
 data/db.json
 
+# Strava export archives and directories
+export_*/
+*.zip
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]

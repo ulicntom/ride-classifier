@@ -1,0 +1,21 @@
+{
+  "target_classes": {
+    "lux_slx": 0,
+    "commute": 1,
+    "canyon": 2,
+    "hardtail": 3
+  },
+  "export_folder_map": {
+    "Lux SLX": "lux_slx",
+    "Commute": "commute",
+    "Canyon": "canyon",
+    "Hardtail": "hardtail",
+    "ROAD": "canyon"
+  },
+  "sensor_serial_map": {},
+  "channel_presence_fallback": {
+    "has_power": "canyon",
+    "has_hr_only": "lux_slx",
+    "gps_only": "commute"
+  }
+}

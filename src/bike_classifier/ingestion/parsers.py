@@ -224,12 +224,10 @@ class TrajectoryParser:
                 f"{file_path.name} has fewer than {MIN_VALID_GPS_POINTS} valid coordinates after filtering."
             )
 
-        # Sort chronologically and drop duplicate timestamps
-        order = np.argsort(arr[:, 0], kind="mergesort")
-        arr = arr[order]
+        #  Drops duplicates and sorts chronologically in one step
         _, unique_indices = np.unique(arr[:, 0], return_index=True)
-        arr = arr[np.sort(unique_indices)]
-
+        arr = arr[unique_indices]
+        
         if len(arr) < MIN_VALID_GPS_POINTS:
             raise InsufficientGpsDataError(
                 f"{file_path.name} has fewer than {MIN_VALID_GPS_POINTS} unique timestamps."

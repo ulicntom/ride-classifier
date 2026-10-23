@@ -3,7 +3,14 @@ data/raw/*
 !data/raw/.gitkeep
 data/processed/*
 !data/processed/.gitkeep
+data/trajectories/*
+!data/trajectories/.gitkeep
+data/models/*
+!data/models/.gitkeep
+data/garth_session/*
+!data/garth_session/.gitkeep
 data/db.json
+*.parquet
 
 # Strava export archives and directories
 export_*/

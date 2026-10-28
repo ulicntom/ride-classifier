@@ -1,15 +1,15 @@
 {
+  "_notes": "The Hardtail mountain bike was retired and upgraded to the Canyon Lux SLX. All historical Hardtail rides are intentionally mapped to 'lux_slx' as part of the unified Mountain Bike discipline.",
   "target_classes": {
     "lux_slx": 0,
     "commute": 1,
-    "canyon": 2,
-    "hardtail": 3
+    "canyon": 2
   },
   "export_folder_map": {
     "Lux SLX": "lux_slx",
     "Commute": "commute",
     "Canyon": "canyon",
-    "Hardtail": "hardtail",
+    "Hardtail": "lux_slx",
     "ROAD": "canyon"
   },
   "sensor_serial_map": {},

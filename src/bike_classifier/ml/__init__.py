@@ -5,6 +5,7 @@ from bike_classifier.ml.model import (
     collate_ride_batch,
     encode_h3_sequence,
 )
+from bike_classifier.ml.predictor import BikePredictor
 from bike_classifier.ml.trainer import (
     ClassMetrics,
     ModelTrainer,
@@ -20,4 +21,5 @@ __all__ = [
     "ClassMetrics",
     "ModelTrainer",
     "TrainingReport",
+    "BikePredictor",
 ]

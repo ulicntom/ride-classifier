@@ -10,6 +10,7 @@ data/models/*
 data/garth_session/*
 !data/garth_session/.gitkeep
 data/db.json
+data/activities_manifest.csv
 *.parquet
 
 # Strava export archives and directories

@@ -1,16 +1,20 @@
 # Bike Activity Classifier
 
-Machine learning classifier for automated bike prediction from GPS trajectories using movement kinematics and Uber H3 spatial tokens.
+Predicts which of my bikes (mountain, road or commute) a ride was done on, from the GPS track alone. It uses movement features such as speed, acceleration and turning, plus H3 map cells for where the ride went.
 
-## Target Disciplines & Bicycle Mapping
+Built with Python and PyTorch, training on a Strava data export.
 
-The model classifies activities into 3 primary cycling disciplines:
+## Running it
 
-| Target Class | Discipline | Mapped Gear in Raw Manifest | Notes |
-| :--- | :--- | :--- | :--- |
-| `lux_slx` | **Mountain Biking** | `Lux SLX`, `Hardtail` | **Note on Hardtail**: The older Hardtail was retired and upgraded to the full-suspension Canyon Lux SLX. All historical Hardtail rides are intentionally merged into `lux_slx` because they share identical trail networks, forest geography, and mountain bike climbing physics. |
-| `canyon` | **Road Cycling** | `Canyon`, `ROAD` | Canyon Endurace road bike on paved roads. |
-| `commute` | **City / Commuting** | `Commute` | Urban utility cycling, errands, and commuting with street stoplights. |
+```bash
+pip install -r requirements.txt
+python scripts/backfill_exports.py   # parse a Strava export into data/
+python scripts/train_cli.py          # train and print metrics
+pytest
+```
 
-## Configuration
-See [`config/bike_config.json`](config/bike_config.json) for mapping and target class configurations.
+Bike-to-class mapping is in [config/bike_config.json](config/bike_config.json).
+
+## License
+
+[MIT](LICENSE)
